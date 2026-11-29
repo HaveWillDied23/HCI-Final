@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HCI Final Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <!--The upper bar thing-->
+    <header>
+        <a href="index.html" class"logo"><b>Working Titles</b></a> <!--When you click it, it goes well main page? -->
+        <nav>
+            <ul>
+                <li>
+                    <a href="GameList.html">Games</a>
+                    <ul> <!--This would be dropdown-->
+                        <li>
+                            <a href="PlaceHolder.html">Game #1</a>
+                        </li>
+                        <li>
+                            <a href="PlaceHolder.html">Game #2</a>
+                        </li>
+                        <li>
+                            <a href="PlaceHolder.html">Game #3</a>
+                        </li>
+                        <li>
+                            <a href="GameList.html">MORE!</a> 
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="PlaceHolder.html">News</a>
+                </li>
+                <li>
+                    <a href="PlaceHolder.html">Shop</a>
+                </li>
+                <li>
+                    <a href="PlaceHolder.html">Support</a>
+                </li>
+            </ul>
+        </nav>
+        <a href="Login.html" class="btn">LogIn</a>
+    </header>
+
+    <main>
+        <section class="ImgSlide">  <!--The image sliding-->
+
+            <button type="button" class="Prev" aria-label="Previous Slide">&#10094;</button> <!--Previous-->
+
+            <!--The Image Slide-->
+            <div class="slide active">
+                <img src="Photo/Slide1.png" alt="Ancient Looking Game">
+                <a href="PlaceHolder.html" class="btn">Learn More</a>
+            </div>
+            <div class="slide">
+                <img src="Photo/Slide2.png" alt="Pragmata">
+                <a href="PlaceHolder.html" class="btn">Learn More</a>
+            </div>
+            <div class="slide">
+                <img src="Photo/Stock.jpg" alt="Pragmata">
+                <a href="PlaceHolder.html" class="btn">Learn More</a>
+
+            </div>            
+            <button type="button" class="Next" aria-label="Next Slide">&#10095;</button> <!--Next-->
+
+            <!--The dots that show what slides you are at-->
+            <div class="dots">
+                <button type="button" class="dot active" data-slide="0" aria-label="Slide1"></button>
+                <button type="button" class="dot" data-slide="1" aria-label="Slide2"></button>
+                <button type="button" class="dot" data-slide="2" aria-label="Slide3"></button>
+            </div>
+
+        </section>
+        <section class="featured">
+            <h2>Featured Titles</h2>
+        </section>
+
+    </main>
+    <audio id="BgMusic" src="Photo/Outset-Island.mp3" controls loop></audio> <!--idk i need music rn-->
+    <script src="jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
