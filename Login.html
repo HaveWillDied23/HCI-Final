@@ -4,33 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Log In Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header>
+        <a href="index.html" class="logo"><b>5-BIT GAMES</b></a> <!--When you click it, it goes well main page? -->
+    </header>
   <main>
     <section class="signup">
       <h1>Sign up</h1>
-      <f action="#" method="post">
-        <div>
+      <form action="#" method="post">
+        <div class="field">
           <label for="username">Username</label>
-          <input type="text" id="username" name="username" autocomplete="off" required>
+          <small id="username-rules" class="field-rules">3 to 20 characters.</small>
+          <input type="text" id="username" name="username" autocomplete="off" placeholder=" " minlength="3" maxlength="20" aria-describedby="username-rules" required>
         </div>
-        <div>
-          <label for="password">Password</label>
-          <input type="password" id="password" name="password" autocomplete="new-password" required>
-        </div>
-        <div>
+        <div class="field">
           <label for="email">E-mail</label>
-          <input type="email" id="email" name="email" autocomplete="email" required>
+          <small id="email-rules" class="field-rules">No spaces, exactly one @, and a dot followed by a suffix.</small>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder=" " pattern="[^\s@]+@[^\s@.]+(\.[^\s@.]+)+" aria-describedby="email-rules" required>
         </div>
-        <input type="checkbox" id="terms" name="terms" required>
-        <label for="terms">I agree to the terms and conditions that apply</label>
-        <button type="button">Register</button>
-        <p>or</p>
-        <p class= "login separator">log in using</p>
+        <div class="field">
+          <label for="password">Password</label>
+          <small id="password-rules" class="field-rules">At least 8 characters, including uppercase, lowercase, a number, and a special character.</small>
+          <input type="password" id="password" name="password" autocomplete="new-password" placeholder=" " minlength="8" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9\s]).{8,}" aria-describedby="password-rules" required>
         </div>
+        <div class="terms-row">
+          <input type="checkbox" id="terms" class="checkterm" name="terms" required>
+          <label for="terms" class="terms">I agree to <a href="TermsAndConditions.html">the terms and conditions</a> that apply</label>
+        </div>
+        <button type="submit" class="btn">Register</button>
       </form>
     </section>
   </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 5-BIT GAMES | HCI Final Project</p>
+  </footer>
 </body>
 </html>

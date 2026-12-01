@@ -4,17 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HCI Final Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body> 
-    <!--The upper bar thing-->
     <header>
-        <a href="index.html" class"logo"><b>5-BIT GAMES</b></a> <!--When you click it, it goes well main page? -->
+        <a href="index.html" class="logo"><b>5-BIT GAMES</b></a> <!--When you click it, it goes well main page? -->
         <nav>
             <ul>
                 <li>
                     <a href="GameList.html">Games</a>
-                    <ul> <!--This would be dropdown-->
+                    <ul> 
                         <li>
                             <a href="PlaceHolder.html">Game #1</a>
                         </li>
@@ -46,25 +48,22 @@
     <main>
         <section class="ImgSlide">  <!--The image sliding-->
 
-            <button type="button" class="Prev" aria-label="Previous Slide">&#10094;</button> <!--Previous-->
+            <button type="button" class="Prev" aria-label="Previous Slide">&#10094;</button>
 
-            <!--The Image Slide-->
             <div class="slide active">
-                <img src="Photo/Slide2.png" alt="Pragmata">
-                <a href="PlaceHolder.html" class="btn">Learn More</a>
+                <img src="Photo/Slide1.png" alt="Pragmata">
+                <a href="GameList.html" class="btn">Learn More</a>
             </div>
             <div class="slide">
-                <img src="Photo/DMCSlide.png" alt="DMC">
-                <a href="PlaceHolder.html" class="btn">Learn More</a>
+                <img src="Photo/Slide2.png" alt="DMC">
+                <a href="GameList.html" class="btn">Learn More</a>
             </div>
             <div class="slide">
                 <img src="Photo/Slide3.png" alt="StreetFighter">
-                <a href="PlaceHolder.html" class="btn">Learn More</a>
+                <a href="GameList.html" class="btn">Learn More</a>
+            </div>
+            <button type="button" class="Next" aria-label="Next Slide">&#10095;</button>
 
-            </div>            
-            <button type="button" class="Next" aria-label="Next Slide">&#10095;</button> <!--Next-->
-
-            <!--The dots that show what slides you are at-->
             <div class="dots">
                 <button type="button" class="dot active" data-slide="0" aria-label="Slide1"></button>
                 <button type="button" class="dot" data-slide="1" aria-label="Slide2"></button>
@@ -72,11 +71,24 @@
             </div>
 
         </section>
-        <section class="featured">
+        <section class="news">
             <h2>News</h2>
+
+            <article class="news-card">
+                <h3>Headline #1</h3>
+                <p>few lines of the body</p>
+            </article>
+
+            <article class="news-card">
+                <h3>Headline #2</h3>
+                <p>few lines of the body</p>
+            </article>
         </section>
 
     </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 5-BIT GAMES | HCI Final Project</p>
+    </footer>
     <script src="jquery-3.7.1.min.js"></script>
     <script src="script.js"></script>
 </body>
