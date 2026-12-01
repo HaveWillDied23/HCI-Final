@@ -1,0 +1,684 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Playfair Display", serif;
+    color: white;
+    background-color: #000;
+}
+
+.footer {
+    margin-top: 40px;
+    padding: 18px 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    color: #bdbdbd;
+    font-size: 14px;
+    text-align: center;
+}
+
+button, input, select, textarea {
+    font-family: inherit;
+}
+
+header{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+}
+
+.logo{
+    font-size: 25px;
+    color: white;
+    text-decoration: none;
+}
+
+nav {
+    margin-left: 30px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav ul li {
+    position : relative;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: #28a9e9;
+}
+
+nav ul li ul{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 150px;
+
+    background-color: black;
+
+    padding: 10px 0;
+
+    z-index: 100;
+}
+
+nav ul li:hover ul{
+    display: block;
+}
+
+nav ul li ul li{
+    padding: 10px 15px;
+}
+
+nav ul li ul li a{
+    display: block;
+    font-size: 15px;
+}
+
+nav > ul > li:first-child > a::after{
+    content: "▼";
+    font-size: 12px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #28a9e9;
+    color: white;
+
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+
+    border-radius: 15px;
+
+    transition: background-color 0.3s ease;
+}
+
+header > .btn {
+    width: 170px;
+    height: 40px;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background-color: rgba(49, 147, 186, 0.9);
+}
+
+.ImgSlide{
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+    position: relative;
+    width: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+    display: block;
+    opacity: 1;
+}
+
+.slide img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.slide .btn {
+    position: absolute;
+    left: 30px;
+    bottom: 95px;
+
+    width: 200px;
+    height: 50px;
+
+    font-size: 15px;
+}
+
+.Prev, .Next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+
+    background-color: white;
+    color: black;
+    border: none;
+
+    font-size: 15px;
+    cursor: pointer;
+
+    z-index: 10;
+    transition: background-color 0.3s ease;
+}
+
+.Prev:hover, .Next:hover {
+    background-color: #28a9e9;
+    color: white;
+}
+
+.Prev {
+    left: 13px;
+}
+
+.Next {
+    right: 13px;
+}
+
+.dots {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    gap: 15px;
+
+    z-index: 10;
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: white;
+    opacity: 0.75;
+
+    cursor: pointer;
+}
+
+.dot.active {
+    opacity: 1;
+}
+
+
+.news {
+    padding: 30px 45px 60px;
+}
+
+.news h2 {
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+
+.news-card {
+    max-width: 670px;
+    padding: 35px 45px;
+    margin-bottom: 65px;
+
+    background-color: #111;
+    border-radius: 35px;
+}
+
+.news-card h3 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.news-card p {
+    font-size: 18px;
+}
+
+/* Sign Up Page */
+
+.signup {
+    width: 100%;
+    max-width: 420px;
+    margin: 20px auto;
+    padding: 0px 20px;
+    text-align: center;
+}
+
+.signup h1 {
+    font-size: 40px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.signup form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.signup .field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.signup label {
+    font-size: 18px;
+    margin-bottom: 8px;
+    padding-left: 10px;
+}
+
+.signup input[type="text"], .signup input[type="password"], .signup input[type="email"] {
+    width: 100%;
+    height: 42px;
+    padding: 0 15px;
+
+    background-color: white;
+    color: #000;
+    border: 2px solid transparent;
+    border-radius: 15px;
+
+    font-size: 15px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.signup input[type="text"]:focus,
+.signup input[type="password"]:focus,
+.signup input[type="email"]:focus {
+    outline: none;
+    border-color: #28a9e9;
+    box-shadow: 0 0 0 3px rgba(40, 169, 233, 0.35);
+}
+
+.signup .field-rules {
+    padding-left: 10px;
+    margin-bottom: 5px;
+    color: #bdbdbd;
+    font-size: 12px;
+}
+
+.signup .field input:not(:placeholder-shown):valid {
+    border-color: #2e9d55;
+}
+
+.signup .field input:not(:placeholder-shown):valid + .field-rules {
+    color: #2e9d55;
+}
+
+.signup .field-rules:has(+ input:not(:placeholder-shown):valid) {
+    color: #2e9d55;
+}
+
+.signup .field input:not(:placeholder-shown):invalid {
+    border-color: #d64545;
+}
+
+.signup .field input:not(:placeholder-shown):invalid + .field-rules {
+    color: #d64545;
+}
+
+.signup .field-rules:has(+ input:not(:placeholder-shown):invalid) {
+    color: #d64545;
+}
+
+.signup .terms {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.signup .terms-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.signup .terms-row input[type="checkbox"] {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: #28a9e9;
+    cursor: pointer;
+}
+
+.signup .terms a {
+    color: #28a9e9;
+    text-decoration: none;
+}
+
+.signup .terms a:hover {
+    color: rgba(49, 147, 186, 0.9);
+}
+
+.signup .btn {
+    align-self: center;
+    width: 176px;
+    height: 42px;
+    border: none;
+    border-radius: 15px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+/* Games Page */
+
+.featured {
+    padding: 20px 15px 60px;
+}
+
+.featured h2 {
+    font-size: 50px;
+    margin-bottom: 40px;
+}
+
+.Game-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px 30px;
+
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+.game-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.game-card > a:first-child {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+
+    color: white;
+    text-decoration: none;
+}
+
+.game-card img {
+    width: 100%;
+    max-width: 260px;
+    height: 190px;
+    object-fit: contain;
+
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.game-card h3 {
+    font-size: 20px;
+    font-weight: normal;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.game-card > a:first-child:hover h3 {
+    color: #28a9e9;
+}
+
+.game-card .genre {
+    margin: 5px;
+    margin-bottom: 10px;
+    font-size: 10px;
+    text-transform: uppercase;
+}
+
+.btn-download {
+    width: 45px;
+    height: 40px;
+
+    border-radius: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-download svg {
+    transition: transform 0.3s ease;
+}
+
+
+
+/* Newsletter Page */
+
+.newsletter {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.newsletter-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    padding: 40px 30px;
+}
+
+.newsletter-content h1 {
+    max-width: 420px;
+    margin-bottom: 40px;
+
+    font-size: 50px;
+    text-align: center;
+}
+
+.newsletter-content form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 340px;
+}
+
+.newsletter-content label {
+    font-size: 20px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+.newsletter-content input[type="email"] {
+    width: 100%;
+    height: 40px;
+    padding: 0 15px;
+    box-sizing: border-box;
+
+    background-color: white;
+    color: #000;
+    border: 2px solid transparent;
+    border-radius: 15px;
+
+    font-size: 15px;
+    transition: border-color 0.3s ease;
+}
+
+.newsletter-content input[type="email"]:focus {
+    outline: none;
+    border-color: #28a9e9;
+}
+
+.newsletter-content .field-rules {
+    display: block;
+    margin-bottom: 5px;
+    padding-left: 10px;
+    color: #bdbdbd;
+    font-size: 12px;
+}
+
+.newsletter-content input[type="email"]:not(:placeholder-shown):valid {
+    border-color: #2e9d55;
+}
+
+.newsletter-content input[type="email"]:not(:placeholder-shown):valid + .field-rules {
+    color: #2e9d55;
+}
+
+.newsletter-content .field-rules:has(+ input[type="email"]:not(:placeholder-shown):valid) {
+    color: #2e9d55;
+}
+
+.newsletter-content input[type="email"]:not(:placeholder-shown):invalid {
+    border-color: #d64545;
+}
+
+.newsletter-content input[type="email"]:not(:placeholder-shown):invalid + .field-rules {
+    color: #d64545;
+}
+
+.newsletter-content .field-rules:has(+ input[type="email"]:not(:placeholder-shown):invalid) {
+    color: #d64545;
+}
+
+.newsletter-content .btn {
+    align-self: center;
+    width: 100%;
+    max-width: 200px;
+    height: 45px;
+    margin-top: 20px;
+
+    border: none;
+    border-radius: 15px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.newsletter-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.newsletter-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-position: center;
+}
+
+
+@media (max-width: 780px) {
+    header {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    nav {
+        margin-left: 0;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    header > .btn {
+        width: 110px;
+        height: 38px;
+    }
+
+    .slide .btn {
+        left: 20px;
+        bottom: 40px;
+        width: 150px;
+        height: 45px;
+    }
+
+    .Prev, .Next {
+        width: 40px;
+        height: 40px;
+    }
+
+    .featured h2 {
+        font-size: 38px;
+    }
+
+    .newsletter {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .newsletter-content {
+        padding: 40px 20px;
+    }
+
+    .newsletter-content h1 {
+        font-size: clamp(32px, 8vw, 44px);
+    }
+
+    .newsletter-image img {
+        height: auto;
+        object-fit: contain;
+    }
+
+    .news {
+        padding: 20px 20px 40px;
+    }
+
+    .news h2 {
+        font-size: 38px;
+    }
+
+    .news-card {
+        padding: 25px;
+        margin-bottom: 30px;
+        border-radius: 25px;
+    }
+
+    .news-card h3 {
+        font-size: 32px;
+    }
+
+
+    .signup {
+        margin: 25px auto;
+    }
+
+    .signup h1 {
+        font-size: 28px;
+    }
+
+    .Game-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 20px;
+    }
+
+    .game-card img {
+        height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .Game-list {
+        grid-template-columns: 1fr;
+    }
+}
