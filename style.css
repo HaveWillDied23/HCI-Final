@@ -9,7 +9,7 @@ body{
     background-color: #000;
 }
 
-.site-footer {
+.footer {
     margin-top: 40px;
     padding: 18px 15px;
     border-top: 1px solid rgba(255, 255, 255, 0.2);
@@ -292,9 +292,9 @@ header > .btn {
     background-color: white;
     color: #000;
     border: 2px solid transparent;
-    border-radius: 12px;
+    border-radius: 15px;
 
-    font-size: 16px;
+    font-size: 15px;
     transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -321,11 +321,19 @@ header > .btn {
     color: #2e9d55;
 }
 
+.signup .field-rules:has(+ input:not(:placeholder-shown):valid) {
+    color: #2e9d55;
+}
+
 .signup .field input:not(:placeholder-shown):invalid {
     border-color: #d64545;
 }
 
 .signup .field input:not(:placeholder-shown):invalid + .field-rules {
+    color: #d64545;
+}
+
+.signup .field-rules:has(+ input:not(:placeholder-shown):invalid) {
     color: #d64545;
 }
 
@@ -368,14 +376,209 @@ header > .btn {
     width: 176px;
     height: 42px;
     border: none;
-    border-radius: 12px;
+    border-radius: 15px;
     font-size: 15px;
     cursor: pointer;
 }
 
 
+/* Games Page */
 
-@media (max-width: 768px) {
+.featured {
+    padding: 20px 15px 60px;
+}
+
+.featured h2 {
+    font-size: 50px;
+    margin-bottom: 40px;
+}
+
+.Game-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px 30px;
+
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+.game-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.game-card > a:first-child {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+
+    color: white;
+    text-decoration: none;
+}
+
+.game-card img {
+    width: 100%;
+    max-width: 260px;
+    height: 190px;
+    object-fit: contain;
+
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.game-card h3 {
+    font-size: 20px;
+    font-weight: normal;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.game-card > a:first-child:hover h3 {
+    color: #28a9e9;
+}
+
+.game-card .genre {
+    margin: 5px;
+    margin-bottom: 10px;
+    font-size: 10px;
+    text-transform: uppercase;
+}
+
+.btn-download {
+    width: 45px;
+    height: 40px;
+
+    border-radius: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-download svg {
+    transition: transform 0.3s ease;
+}
+
+
+
+/* Newsletter Page */
+
+.newsletter {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.newsletter-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    padding: 40px 30px;
+}
+
+.newsletter-content h1 {
+    max-width: 420px;
+    margin-bottom: 40px;
+
+    font-size: 50px;
+    text-align: center;
+}
+
+.newsletter-content form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 340px;
+}
+
+.newsletter-content label {
+    font-size: 20px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+.newsletter-content input[type="email"] {
+    width: 100%;
+    height: 40px;
+    padding: 0 15px;
+    box-sizing: border-box;
+
+    background-color: white;
+    color: #000;
+    border: 2px solid transparent;
+    border-radius: 15px;
+
+    font-size: 15px;
+    transition: border-color 0.3s ease;
+}
+
+.newsletter-content input[type="email"]:focus {
+    outline: none;
+    border-color: #28a9e9;
+}
+
+.newsletter-content .field-rules {
+    display: block;
+    margin-bottom: 5px;
+    padding-left: 10px;
+    color: #bdbdbd;
+    font-size: 12px;
+}
+
+.newsletter-content input[type="email"]:not(:placeholder-shown):valid {
+    border-color: #2e9d55;
+}
+
+.newsletter-content input[type="email"]:not(:placeholder-shown):valid + .field-rules {
+    color: #2e9d55;
+}
+
+.newsletter-content .field-rules:has(+ input[type="email"]:not(:placeholder-shown):valid) {
+    color: #2e9d55;
+}
+
+.newsletter-content input[type="email"]:not(:placeholder-shown):invalid {
+    border-color: #d64545;
+}
+
+.newsletter-content input[type="email"]:not(:placeholder-shown):invalid + .field-rules {
+    color: #d64545;
+}
+
+.newsletter-content .field-rules:has(+ input[type="email"]:not(:placeholder-shown):invalid) {
+    color: #d64545;
+}
+
+.newsletter-content .btn {
+    align-self: center;
+    width: 100%;
+    max-width: 200px;
+    height: 45px;
+    margin-top: 20px;
+
+    border: none;
+    border-radius: 15px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.newsletter-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.newsletter-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-position: center;
+}
+
+
+@media (max-width: 780px) {
     header {
         height: auto;
         flex-wrap: wrap;
@@ -420,6 +623,23 @@ header > .btn {
         font-size: 38px;
     }
 
+    .newsletter {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .newsletter-content {
+        padding: 40px 20px;
+    }
+
+    .newsletter-content h1 {
+        font-size: clamp(32px, 8vw, 44px);
+    }
+
+    .newsletter-image img {
+        height: auto;
+        object-fit: contain;
+    }
+
     .news {
         padding: 20px 20px 40px;
     }
@@ -438,11 +658,27 @@ header > .btn {
         font-size: 32px;
     }
 
+
     .signup {
         margin: 25px auto;
     }
 
     .signup h1 {
         font-size: 28px;
+    }
+
+    .Game-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 20px;
+    }
+
+    .game-card img {
+        height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .Game-list {
+        grid-template-columns: 1fr;
     }
 }
